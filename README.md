@@ -7,11 +7,8 @@
 ## 项目
 
 - [cuda-girth](https://github.com/Liucong-JunZi/cuda-girth)：使用 CUDA 计算大规模图的 girth。
-- [Voice × Computer Dual-Agent](https://github.com/Liucong-JunZi/Agent-operating-the-computer-while-on-a-phone-call)：语音 Agent 与电脑操作 Agent 协同工作。
-- [FinanceVision-AIagent](https://github.com/Liucong-JunZi/FinanceVision-AIagent)：自动生成金融视频的处理流水线。
-- [Image Search Eval](https://github.com/Liucong-JunZi/Personal-image-search-engine-reference-problem-solution)：以文搜图检索与评测。
 - [JUNzi Web](https://github.com/Liucong-JunZi/JUNzi-s-web)：个人网站与作品集。
-- [Xiyou Galgame](https://github.com/Liucong-JunZi/Xiyou_galgame-base-on-Librian)：基于 Librian 的《西游记》文字冒险游戏。
+
 
 ## 联系
 
